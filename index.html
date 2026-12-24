@@ -373,6 +373,24 @@
           </ul>
         </div>
 
+        <!-- ===== TEACHING VIDEOS (cards are built from videos.js) ===== -->
+        <div class="video-showcase" id="teaching-videos">
+          <h3 class="video-showcase-title reveal">Teaching in Action: Short Video Lessons</h3>
+          <p class="video-showcase-intro reveal">
+            Short 2 to 5 minute lessons that explain AI, Generative AI and
+            quality engineering concepts in simple language. New videos are
+            added regularly.
+          </p>
+
+          <div class="video-grid" id="video-grid">
+            <noscript><p class="video-empty">Please turn on JavaScript to watch the videos.</p></noscript>
+          </div>
+
+          <div class="video-more">
+            <button type="button" class="video-more-btn" id="video-more-btn" hidden>Show more videos</button>
+          </div>
+        </div>
+
         <p class="teaching-availability reveal">
           Available for visiting faculty, guest lectures, corporate training,
           online instruction and project mentoring.
@@ -512,54 +530,25 @@
         <h2 class="section-title">Selected AI &amp; GenAI Work</h2>
         <div class="section-line"></div>
 
-                <!-- LIVE PROJECT: AI PDF Assistant -->
+        <!-- LIVE PROJECT: AI PDF Assistant -->
         <div class="project-feature reveal">
           <div class="project-feature-text">
             <span class="project-label">Live Project &middot; Try it now</span>
             <h3>AI PDF Assistant</h3>
+            <p>Upload a PDF document to get a short AI-generated summary, or ask questions and receive answers based on the document&rsquo;s content. Built with free and open-source tools, deployed online and open to use.</p>
 
-            <!-- EDIT THIS: change the sentence below so it describes exactly what your app does -->
-            <p>An AI-powered assistant for querying and summarizing your PDF documents, deployed online and open to use.</p>
-
-            <!-- EDIT THIS: keep only the technologies you actually used in this app -->
             <ul class="tag-list">
               <li>Python</li>
               <li>Streamlit</li>
+              <li>Generative AI</li>
+              <li>Groq API</li>
+              <li>Open Source</li>
             </ul>
           </div>
 
           <div class="project-feature-action">
             <a href="https://ai-pdf-assistant-pr27.streamlit.app/" class="btn btn-primary" target="_blank" rel="noopener">Open Live App &rarr;</a>
             <small>Opens in a new tab. If the app is asleep, click the wake-up button and wait a few seconds.</small>
-          </div>
-        </div>
-
-        <div class="card-grid card-grid-2">
-          <div class="card project-card reveal">
-            <span class="project-label">GenAI Application</span>
-            <h3>RAG-based Enterprise Assistant</h3>
-            <p>Developed a document question-answering and search workflow using Python, LangChain, a vector database and an LLM. Explored test-suite generation and summarisation use cases.</p>
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>LangChain</li>
-              <li>Vector Database</li>
-              <li>LLM</li>
-              <li>RAG</li>
-            </ul>
-          </div>
-
-          <div class="card project-card reveal">
-            <span class="project-label">Quality Engineering</span>
-            <h3>AI Quality Evaluation</h3>
-            <p>Applied testing considerations spanning retrieval quality, answer relevance and factuality, hallucination, prompt behaviour, robustness and responsible AI.</p>
-            <ul class="tag-list">
-              <li>RAG Testing</li>
-              <li>Hallucination</li>
-              <li>Prompt Testing</li>
-              <li>Responsible AI</li>
-            </ul>
-            <p class="card-demo-note">Try it live: an interactive RAG Quality Lab that runs in your browser, with no data sent anywhere.</p>
-            <a href="https://prithachatterjee2027.github.io/rag-quality-lab/" class="card-link" target="_blank" rel="noopener">Open RAG Quality Lab &rarr;</a>
           </div>
         </div>
       </div>
@@ -645,6 +634,7 @@
     </div>
   </footer>
 
+  <script src="videos.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
